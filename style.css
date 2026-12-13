@@ -1,0 +1,144 @@
+
+
+.Text1 {
+    margin: 20px;
+    flex: 1;
+}
+h1 {
+    margin: 20px;
+}
+
+@font-face {
+font-family: Garamond;
+src: url(../EBGaramond-VariableFont_wght.ttf);}
+
+body {
+    font-family: Garamond;
+}
+
+.textbild {
+    display: flex;
+    align-items: flex-start;
+    gap: 30px;
+    margin: 30px 0;
+}
+
+@media (max-width: 650px) {
+    .textbild {
+        flex-direction: column;
+    }
+
+    .textbild > .grosses {
+        width: 200px;
+        max-width: 100%;
+        flex: 0 1 auto;
+        align-self: center;
+    }
+}
+
+
+/* Großes Bild rechts neben dem Text */
+.textbild > .grosses {
+    display: block;
+    margin-right: 400px;
+    width: 180px;
+    max-width: 24%;
+    height: auto;
+    flex: 0 0 180px;
+    object-fit: contain;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    transform-origin: center;
+}
+
+.textbild > .grosses:hover {
+    transform: scale(1.15);
+    position: relative;
+    z-index: 10;
+}
+
+/* Kleine Bilder innerhalb des Fließtexts */
+.hover-image {
+    display: inline-block;
+    width: 20px;
+    max-width: 32px;
+    height: auto;
+    vertical-align: middle;
+    margin: 0 8px;
+    cursor: pointer;
+    transition: transform 0.3s ease;
+    position: relative;
+    transform-origin: center;
+}
+
+.hover-image:hover {
+    transform: scale(15);
+    z-index: 10;
+}
+.music-container {
+      position: fixed;
+      bottom: 0;
+      right: 0;
+      width: 100%;
+      max-width: 600px;
+      margin: auto;
+}
+
+.staff {
+    width: 100%;
+    height: auto;
+    overflow: visible;
+}
+
+/* Notenlinien */
+.staff-lines {
+    stroke: black;
+    stroke-width: 1.2;
+    fill: none;
+}
+
+/* Violinschlüssel */
+.clef {
+    font-size: 64px;
+    fill: black;
+}
+
+/* Noten */
+.note {
+    cursor: pointer;
+    fill: black;
+    stroke: black;
+    stroke-width: 1.5;
+    transition: fill 0.2s, stroke 0.2s;
+}
+
+/* Hover */
+.note:hover {
+    fill: #e89d08;
+    stroke: #fbbc00;
+}
+
+/* Aktive Note */
+.note.active {
+    fill: #ff6a00;
+    stroke: #ff9500;
+}
+
+
+.note-labels {
+    fill: #333;
+    font-family: Arial, sans-serif;
+    font-size: 13px;
+    text-anchor: middle;
+}
+
+.note-labels text {
+    pointer-events: none;
+}
+
+
+
+#clock {
+    color: red;
+}
